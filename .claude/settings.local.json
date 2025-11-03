@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(terraform validate:*)",
+      "Bash(terraform plan:*)",
+      "Bash(terraform apply:*)",
+      "Bash(agentcore invoke --help:*)",
+      "Bash(aws logs tail:*)",
+      "Bash(python -c \"import boto3; logs=boto3.client(''logs'',region_name=''us-east-1''); streams=logs.describe_log_streams(logGroupName=''/aws/bedrock-agentcore/runtimes/websearch_agent-FQTmDSEZTx-DEFAULT'',orderBy=''LastEventTime'',descending=True,limit=1); stream=streams[''logStreams''][0][''logStreamName'']; events=logs.get_log_events(logGroupName=''/aws/bedrock-agentcore/runtimes/websearch_agent-FQTmDSEZTx-DEFAULT'',logStreamName=stream,limit=20,startFromHead=False); [print(e[''message'']) for e in events[''events''][-10:]]\")",
+      "Bash(python:*)",
+      "Bash(aws ecr get-login-password:*)",
+      "Bash(docker login:*)",
+      "Bash(docker build:*)",
+      "Bash(docker push:*)",
+      "Bash(terraform state list:*)",
+      "mcp__strands__fetch_doc"
+    ],
+    "deny": [],
+    "ask": []
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "awslabs.aws-documentation-mcp-server"
+  ]
+}

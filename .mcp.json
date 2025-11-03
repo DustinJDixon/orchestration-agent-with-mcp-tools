@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "awslabs.aws-documentation-mcp-server": {
+      "command": "uv",
+      "args": ["tool", "run", "--from", "awslabs.aws-documentation-mcp-server@latest", "awslabs.aws-documentation-mcp-server.exe"],
+      "env": {
+        "FASTMCP_LOG_LEVEL": "ERROR",
+        "AWS_DOCUMENTATION_PARTITION": "aws"
+      }
+    },
+    "repossession-agent": {
+      "command": "python",
+      "args": ["mcp_servers/repossession_agent_mcp.py"],
+      "env": {
+        "AWS_REGION": "us-east-1",
+        "REPOSSESSION_AGENT_ID": "arn:aws:bedrock-agentcore:us-east-1:034362072533:runtime/repossession_agent-bu4qfM7Bh9"
+      }
+    }
+  }
+}

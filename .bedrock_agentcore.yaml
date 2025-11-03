@@ -1,0 +1,128 @@
+default_agent: test_agent
+agents:
+  repossession_agent:
+    name: repossession_agent
+    entrypoint: C:/development/projects/strands-agents-terraform-agent-core/repossession_agent_handler.py
+    platform: linux/arm64
+    container_runtime: docker
+    source_path: C:\development\projects\strands-agents-terraform-agent-core
+    aws:
+      execution_role: arn:aws:iam::034362072533:role/AmazonBedrockAgentCoreSDKRuntime-us-east-1-6f188ae988
+      execution_role_auto_create: false
+      account: '034362072533'
+      region: us-east-1
+      ecr_repository: 034362072533.dkr.ecr.us-east-1.amazonaws.com/bedrock-agentcore-repossession_agent
+      ecr_auto_create: false
+      network_configuration:
+        network_mode: PUBLIC
+        network_mode_config: null
+      protocol_configuration:
+        server_protocol: HTTP
+      observability:
+        enabled: true
+      lifecycle_configuration:
+        idle_runtime_session_timeout: null
+        max_lifetime: null
+    bedrock_agentcore:
+      agent_id: repossession_agent-bu4qfM7Bh9
+      agent_arn: arn:aws:bedrock-agentcore:us-east-1:034362072533:runtime/repossession_agent-bu4qfM7Bh9
+      agent_session_id: d52bb5e6-43b3-4385-a03e-f83f762ce434
+    codebuild:
+      project_name: bedrock-agentcore-repossession_agent-builder
+      execution_role: arn:aws:iam::034362072533:role/AmazonBedrockAgentCoreSDKCodeBuild-us-east-1-6f188ae988
+      source_bucket: bedrock-agentcore-codebuild-sources-034362072533-us-east-1
+    memory:
+      mode: STM_AND_LTM
+      memory_id: repossession_agent_mem-6i7VAz6iem
+      memory_arn: arn:aws:bedrock-agentcore:us-east-1:034362072533:memory/repossession_agent_mem-6i7VAz6iem
+      memory_name: repossession_agent_mem
+      event_expiry_days: 30
+      first_invoke_memory_check_done: true
+      was_created_by_toolkit: true
+    authorizer_configuration: null
+    request_header_configuration: null
+    oauth_configuration: null
+  websearch_agent:
+    name: websearch_agent
+    entrypoint: C:/development/projects/strands-agents-terraform-agent-core/agent_handler.py
+    platform: linux/arm64
+    container_runtime: docker
+    source_path: null
+    aws:
+      execution_role: arn:aws:iam::034362072533:role/AmazonBedrockAgentCoreSDKRuntime-us-east-1-232324e6ec
+      execution_role_auto_create: false
+      account: '034362072533'
+      region: us-east-1
+      ecr_repository: 034362072533.dkr.ecr.us-east-1.amazonaws.com/bedrock-agentcore-websearch_agent
+      ecr_auto_create: false
+      network_configuration:
+        network_mode: PUBLIC
+        network_mode_config: null
+      protocol_configuration:
+        server_protocol: HTTP
+      observability:
+        enabled: true
+      lifecycle_configuration:
+        idle_runtime_session_timeout: null
+        max_lifetime: null
+    bedrock_agentcore:
+      agent_id: null
+      agent_arn: null
+      agent_session_id: test-c8ad0a6f95c040448c85d5086c72cabc
+    codebuild:
+      project_name: null
+      execution_role: null
+      source_bucket: null
+    memory:
+      mode: STM_AND_LTM
+      memory_id: websearch_agent_mem-AcZIYGEEwv
+      memory_arn: arn:aws:bedrock-agentcore:us-east-1:034362072533:memory/websearch_agent_mem-AcZIYGEEwv
+      memory_name: websearch_agent_mem
+      event_expiry_days: 30
+      first_invoke_memory_check_done: true
+      was_created_by_toolkit: true
+    authorizer_configuration: null
+    request_header_configuration: null
+    oauth_configuration: null
+  test_agent:
+    name: test_agent
+    entrypoint: C:/development/projects/strands-agents-terraform-agent-core/agent.py
+    platform: linux/arm64
+    container_runtime: docker
+    source_path: C:\development\projects\strands-agents-terraform-agent-core
+    aws:
+      execution_role: arn:aws:iam::034362072533:role/AmazonBedrockAgentCoreSDKRuntime-us-east-1-8bd92bdc12
+      execution_role_auto_create: false
+      account: '034362072533'
+      region: us-east-1
+      ecr_repository: 034362072533.dkr.ecr.us-east-1.amazonaws.com/bedrock-agentcore-test_agent
+      ecr_auto_create: false
+      network_configuration:
+        network_mode: PUBLIC
+        network_mode_config: null
+      protocol_configuration:
+        server_protocol: HTTP
+      observability:
+        enabled: true
+      lifecycle_configuration:
+        idle_runtime_session_timeout: null
+        max_lifetime: null
+    bedrock_agentcore:
+      agent_id: test_agent-J4ayCu9241
+      agent_arn: arn:aws:bedrock-agentcore:us-east-1:034362072533:runtime/test_agent-J4ayCu9241
+      agent_session_id: 10036007-1992-44a2-8c18-0a2383ed9a12
+    codebuild:
+      project_name: bedrock-agentcore-test_agent-builder
+      execution_role: arn:aws:iam::034362072533:role/AmazonBedrockAgentCoreSDKCodeBuild-us-east-1-8bd92bdc12
+      source_bucket: bedrock-agentcore-codebuild-sources-034362072533-us-east-1
+    memory:
+      mode: STM_AND_LTM
+      memory_id: websearch_agent_mem-AcZIYGEEwv
+      memory_arn: null
+      memory_name: test_agent_memory
+      event_expiry_days: 30
+      first_invoke_memory_check_done: false
+      was_created_by_toolkit: false
+    authorizer_configuration: null
+    request_header_configuration: null
+    oauth_configuration: null

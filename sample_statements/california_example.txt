@@ -1,0 +1,103 @@
+STATEMENT OF REPOSSESSION
+California Department of Motor Vehicles
+
+Date Issued: 2024-10-30
+
+====================================
+DEBTOR INFORMATION
+====================================
+
+Debtor: John Michael Smith
+Address: 1234 Oak Street, Los Angeles, CA 90015
+Phone: (555) 123-4567
+Account: ACC-2024-789456
+
+====================================
+CREDITOR INFORMATION
+====================================
+
+Creditor: Pacific Auto Finance Corporation
+Address: 5678 Financial Plaza, San Diego, CA 92101
+Contact: (800) 555-REPO (7376)
+Creditor Contact: collections@pacificauto.example.com
+
+====================================
+REPOSSESSED ASSET DETAILS
+====================================
+
+Asset: 2018 Honda Civic LX Sedan
+VIN: 1HGBH41JXMN109186
+Year: 2018
+Make: Honda
+Model: Civic LX
+Color: Silver
+Repossession Date: 2024-10-15
+Location: 1234 Oak Street, Los Angeles, CA 90015
+Reason: Default on monthly payments - 90 days past due
+
+====================================
+FINANCIAL INFORMATION
+====================================
+
+Original Loan Amount: $18,500.00
+Outstanding Balance: $12,450.50
+Accrued Interest: $1,234.50
+Repossession Fees: $350.00
+Storage Fees: $150.00
+Total Amount Due: $14,185.00
+
+====================================
+LEGAL NOTICE - REDEMPTION RIGHTS
+====================================
+
+Under California Civil Code Section 2983.3, you have the right to
+redeem the repossessed vehicle by paying the total amount due plus
+any additional costs incurred.
+
+Redemption Deadline: 2024-10-30 (15 days from repossession)
+
+To redeem your vehicle, you must:
+1. Pay the full amount due: $14,185.00
+2. Pay all storage fees accrued to date of redemption
+3. Contact the creditor within the redemption period
+4. Arrange payment and pickup within 24 hours of payment
+
+If you fail to redeem within the redemption period, the vehicle
+may be sold at public or private sale as permitted by law.
+
+====================================
+DISPOSITION NOTIFICATION
+====================================
+
+If you do not redeem the vehicle, you will receive notice of the
+sale at least 10 days before the disposition. You will be liable
+for any deficiency between the sale price and the amount owed.
+
+====================================
+CONTACT INFORMATION
+====================================
+
+For questions or to arrange redemption:
+Pacific Auto Finance Corporation
+Collections Department
+Phone: (800) 555-REPO (7376)
+Email: collections@pacificauto.example.com
+Hours: Monday-Friday 8:00 AM - 6:00 PM PST
+
+For legal questions:
+Consult with an attorney regarding your rights under
+California law.
+
+====================================
+DOCUMENT CERTIFICATION
+====================================
+
+This Statement of Repossession is issued in accordance with
+California Civil Code and California Commercial Code provisions
+governing secured transactions and vehicle repossession.
+
+Issued by: Pacific Auto Finance Corporation
+Date: 2024-10-30
+Reference Number: REPO-CA-2024-789456
+
+====================================
